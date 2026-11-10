@@ -1,10 +1,170 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HifiMac · Support</title><link rel="stylesheet" href="style.css"><link rel="icon" href="logo.png"></head><body><div class="wrap">
-<header><img src="logo.png" alt=""><div><h1>HifiMac</h1><p>3D ses motoru · 3D audio engine for your Mac</p></div><nav><a href="index.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
-<div class="card hero"><p><strong>Destek / Support</strong></p><p>Soru, öneri ya da hata bildirimi için / For questions, feedback or bug reports:</p><p><a class="btn" href="mailto:info@yatolye.com?subject=HifiMac">info@yatolye.com</a></p><p>Uygulama içinden de yazabilirsin: Gelişmiş → Geri bildirim → Yaz. / You can also write from inside the app: Advanced → Feedback → Write.</p></div>
-<h2>Sık sorulanlar / FAQ</h2>
-<h3>Ses gelmiyor / No sound</h3><p>İlk açılışta macOS "Sistem Sesi Kaydı" izni ister. Reddedildiyse: Sistem Ayarları → Gizlilik ve Güvenlik → Ekran ve Sistem Sesi Kaydı → HifiMac'i aç, uygulamayı yeniden başlat. / On first launch macOS asks for "System Audio Recording" permission. If it was denied: System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording → enable HifiMac, then relaunch.</p>
-<h3>Şarkı tanınmıyor / Song not recognized</h3><p>Spotify, Müzik ya da tarayıcı için macOS "Otomasyon" izni gerekir; ilk kullanımda sorulur. Gelişmiş → Şarkı tanıma açık olmalı. / macOS asks for Automation permission for Spotify, Music or your browser on first use. Advanced → Song recognition must be on.</p>
-<h3>Satın alma / Purchase</h3><p>HifiMac Pro tek seferlik bir satın almadır; abonelik yoktur. Yeni bir Mac'te Gelişmiş → HifiMac Pro → Yükselt → "Satın alımı geri yükle". / HifiMac Pro is a one-time purchase, no subscription. On a new Mac use Advanced → HifiMac Pro → Upgrade → "Restore purchase".</p>
-<h3>Kısayollar / Hotkeys</h3><ul><li>⌃⌥1 Müzik · ⌃⌥2 Film · ⌃⌥3 Diyalog</li><li>⌃⌥A Otomatik mod · ⌃⌥0 Efekt aç/kapa</li></ul>
-<footer>© 2026 Deniz Can · <a href="privacy.html">Gizlilik Politikası / Privacy Policy</a></footer></div></body></html>
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hifinity · 3D sound for every app</title>
+<meta name="description" content="Hifinity makes everything you play sound fuller: 3D stage, song-aware tone, 10-band equalizer, headphone correction and per-app volume. One-time purchase, no account.">
+<meta property="og:title" content="Hifinity · 3D sound for every app">
+<meta property="og:image" content="shots/shot1_en.jpg">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function(){var l;try{l=localStorage.getItem('lang')}catch(e){}
+  if(!l)l=(navigator.language||'en').toLowerCase().indexOf('tr')===0?'tr':'en';
+  document.documentElement.dataset.lang=l;document.documentElement.lang=l})();
+</script>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#"><img src="logo.png" alt="">Hifinity</a>
+  <nav>
+    <a class="hide-sm" href="#features"><span lang="en">Features</span><span lang="tr">Özellikler</span></a>
+    <a class="hide-sm" href="#pricing"><span lang="en">Pricing</span><span lang="tr">Fiyat</span></a>
+    <a href="#support"><span lang="en">Support</span><span lang="tr">Destek</span></a>
+    <button class="switch" onclick="setLang()"><span lang="en">Türkçe</span><span lang="tr">English</span></button>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1 lang="en">Everything you play<br>sounds <mark>fuller</mark></h1>
+  <h1 lang="tr">Çaldığın her şey<br>daha <mark>dolu</mark> duyulur</h1>
+  <p class="sub" lang="en">Hifinity lives in your menu bar and enhances every sound: Spotify, YouTube, films, games and calls. It recognizes the song and picks the tone that fits.</p>
+  <p class="sub" lang="tr">Hifinity menü çubuğunda yaşar ve her sesi iyileştirir: Spotify, YouTube, film, oyun, toplantı. Çalan şarkıyı tanır, ona uygun tınıyı kendisi seçer.</p>
+  <a class="cta" href="https://apps.apple.com/app/id6829588109">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.6 13.9H7.4a.9.9 0 0 1 0-1.8h9.2a.9.9 0 0 1 0 1.8Zm-1.2-3.4-2.6-4.6a.9.9 0 0 0-1.6 0l-2.6 4.6a.9.9 0 1 1-1.6-.9l2.6-4.6a2.7 2.7 0 0 1 4.8 0l2.6 4.6a.9.9 0 0 1-1.6.9Z"/></svg>
+    <span lang="en">Get it on the App Store</span><span lang="tr">App Store'dan indir</span>
+  </a>
+  <p class="note" lang="en">Free for 7 days · then a one-time purchase · macOS 14.2 or later</p>
+  <p class="note" lang="tr">7 gün ücretsiz · sonra tek seferlik satın alma · macOS 14.2 ve üstü</p>
+</section>
+
+<div class="stage">
+  <div class="shot" lang="en"><img src="shots/hero_en.jpg" alt="Hifinity menu bar panel playing a song" width="1600" height="729"></div>
+  <div class="shot" lang="tr"><img src="shots/hero_tr.jpg" alt="Hifinity menü çubuğu paneli" width="1600" height="729"></div>
+</div>
+
+<section class="features" id="features">
+  <div>
+    <svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg>
+    <h3 lang="en">3D sound stage</h3><h3 lang="tr">3D ses sahnesi</h3>
+    <p lang="en">Moves the sound outside your headphones or speakers.</p><p lang="tr">Sesi kulaklığın ya da hoparlörün dışına taşır.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>
+    <h3 lang="en">Tone that fits the song</h3><h3 lang="tr">Şarkıya göre tını</h3>
+    <p lang="en">Recognizes the track and picks the tone and EQ for its genre.</p><p lang="tr">Parçayı tanır, türüne uygun tınıyı ve ekolayzeri seçer.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 24 24"><path d="M5 3v18M12 3v18M19 3v18"/><circle cx="5" cy="15" r="2"/><circle cx="12" cy="8" r="2"/><circle cx="19" cy="13" r="2"/></svg>
+    <h3 lang="en">10-band equalizer</h3><h3 lang="tr">10 bantlı ekolayzer</h3>
+    <p lang="en">A curve for each song, plus your own Personal curve.</p><p lang="tr">Her şarkıya bir eğri, bir de sana özel Kişisel eğri.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg>
+    <h3 lang="en">Headphone correction</h3><h3 lang="tr">Kulaklık düzeltme</h3>
+    <p lang="en">Measured curves for nearly 4,000 models, applied when you plug in.</p><p lang="tr">4000'e yakın modelin ölçülmüş eğrisi, takınca kendiliğinden.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+    <h3 lang="en">Volume for every app</h3><h3 lang="tr">Her uygulamaya ayrı ses</h3>
+    <p lang="en">Turn Zoom down and Spotify up, each on its own slider.</p><p lang="tr">Zoom'u kıs, Spotify'ı aç; her biri kendi kaydırıcısında.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M4 4l16 16"/></svg>
+    <h3 lang="en">Karaoke and 3× volume</h3><h3 lang="tr">Karaoke ve 3 kat ses</h3>
+    <p lang="en">Remove the vocals, or go past your Mac's 100%.</p><p lang="tr">Vokali çıkar ya da %100 sesin üstüne çık.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20"/></svg>
+    <h3 lang="en">Menu bar app</h3><h3 lang="tr">Menü çubuğu uygulaması</h3>
+    <p lang="en">One click: artwork, app volumes, mode, tone and EQ.</p><p lang="tr">Tek tık: kapak, uygulama sesleri, mod, tını ve ekolayzer.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+    <h3 lang="en">Light, native, private</h3><h3 lang="tr">Hafif, yerel, gizli</h3>
+    <p lang="en">Audio is processed only on your Mac. No account, no tracking.</p><p lang="tr">Ses yalnızca Mac'inde işlenir. Hesap yok, takip yok.</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2 lang="en">See it in action</h2><h2 lang="tr">Yakından bak</h2>
+  <div class="strip" lang="en">
+    <img src="shots/shot2_en.jpg" alt="Tone and equalizer" loading="lazy">
+    <img src="shots/shot3_en.jpg" alt="Headphone correction" loading="lazy">
+    <img src="shots/shot5_en.jpg" alt="Per-app volume" loading="lazy">
+    <img src="shots/shot6_en.jpg" alt="Visualizer" loading="lazy">
+    <img src="shots/shot4_en.jpg" alt="Features" loading="lazy">
+    <img src="shots/shot7_en.jpg" alt="Hifinity Pro" loading="lazy">
+  </div>
+  <div class="strip" lang="tr">
+    <img src="shots/shot2_tr.jpg" alt="Tını ve ekolayzer" loading="lazy">
+    <img src="shots/shot3_tr.jpg" alt="Kulaklık düzeltme" loading="lazy">
+    <img src="shots/shot5_tr.jpg" alt="Uygulama başına ses" loading="lazy">
+    <img src="shots/shot6_tr.jpg" alt="Görselleştirici" loading="lazy">
+    <img src="shots/shot4_tr.jpg" alt="Özellikler" loading="lazy">
+    <img src="shots/shot7_tr.jpg" alt="Hifinity Pro" loading="lazy">
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <h2 lang="en">No account. <mark>No subscription.</mark></h2><h2 lang="tr">Hesap yok. <mark>Abonelik yok.</mark></h2>
+  <div class="plans">
+    <div class="plan">
+      <h3 lang="en">Free</h3><h3 lang="tr">Ücretsiz</h3>
+      <p class="price" lang="en">Everything unlocked for the first 7 days</p><p class="price" lang="tr">İlk 7 gün her şey açık</p>
+      <ul lang="en"><li>Core effect, 30 minutes each time you switch it on</li><li>Visualizer</li><li>Song recognition</li></ul>
+      <ul lang="tr"><li>Temel efekt, her açılışta 30 dakika</li><li>Görselleştirici</li><li>Şarkı tanıma</li></ul>
+    </div>
+    <div class="plan pro">
+      <h3>Hifinity Pro</h3>
+      <p class="price" lang="en">One-time purchase, yours for good</p><p class="price" lang="tr">Tek seferlik satın alma, kalıcı olarak senin</p>
+      <ul lang="en"><li>All tones; Music, Film, Dialog and Auto modes</li><li>Equalizer, headphone correction, karaoke, booster</li><li>Per-app volume, 15-second clips, 7 app icon colors</li></ul>
+      <ul lang="tr"><li>Tüm tınılar; Müzik, Film, Diyalog ve Otomatik mod</li><li>Ekolayzer, kulaklık düzeltme, karaoke, ses yükseltici</li><li>Uygulama başına ses, 15 sn klip, 7 renkte simge</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="support">
+  <h2 lang="en">Support</h2><h2 lang="tr">Destek</h2>
+  <details>
+    <summary><span lang="en">I hear no difference / no sound</span><span lang="tr">Fark duymuyorum / ses gelmiyor</span></summary>
+    <p lang="en">On first launch macOS asks for "System Audio Recording" permission. If it was denied: System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording → enable Hifinity, then relaunch it.</p>
+    <p lang="tr">İlk açılışta macOS "Sistem Sesi Kaydı" izni ister. Reddedildiyse: Sistem Ayarları → Gizlilik ve Güvenlik → Ekran ve Sistem Sesi Kaydı → Hifinity'yi aç, uygulamayı yeniden başlat.</p>
+  </details>
+  <details>
+    <summary><span lang="en">The song isn't recognized</span><span lang="tr">Şarkı tanınmıyor</span></summary>
+    <p lang="en">macOS asks for Automation permission for Spotify, Music or your browser on first use. Advanced → Song recognition must be on.</p>
+    <p lang="tr">Spotify, Müzik ya da tarayıcı için macOS ilk kullanımda "Otomasyon" izni ister. Gelişmiş → Şarkı tanıma açık olmalı.</p>
+  </details>
+  <details>
+    <summary><span lang="en">Restoring a purchase</span><span lang="tr">Satın alımı geri yükleme</span></summary>
+    <p lang="en">Hifinity Pro is a one-time purchase. On a new Mac use Advanced → Hifinity Pro → Upgrade → "Restore purchase".</p>
+    <p lang="tr">Hifinity Pro tek seferlik bir satın almadır. Yeni bir Mac'te Gelişmiş → Hifinity Pro → Yükselt → "Satın alımı geri yükle".</p>
+  </details>
+  <details>
+    <summary><span lang="en">Keyboard shortcuts</span><span lang="tr">Klavye kısayolları</span></summary>
+    <ul lang="en"><li>⌃⌥1 Music · ⌃⌥2 Film · ⌃⌥3 Dialog</li><li>⌃⌥A Auto mode · ⌃⌥0 Effect on/off</li></ul>
+    <ul lang="tr"><li>⌃⌥1 Müzik · ⌃⌥2 Film · ⌃⌥3 Diyalog</li><li>⌃⌥A Otomatik mod · ⌃⌥0 Efekt aç/kapa</li></ul>
+  </details>
+</section>
+
+<section class="contact">
+  <p lang="en">Questions, ideas or a bug? Write to us, or use Advanced → Feedback inside the app.</p>
+  <p lang="tr">Soru, öneri ya da hata? Bize yaz ya da uygulamada Gelişmiş → Geri bildirim'i kullan.</p>
+  <a class="cta" href="mailto:info@yatolye.com?subject=Hifinity">info@yatolye.com</a>
+</section>
+
+<footer class="site-footer">
+  <span>© 2026 Deniz Can</span>
+  <a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="tr">Gizlilik Politikası</span></a>
+  <span class="credit" lang="en">Headphone correction curves are derived from the <a href="https://github.com/jaakkopasanen/AutoEq">AutoEq</a> project (MIT License, Jaakko Pasanen) using oratory1990, Rtings and Kuulokenurkka measurements.</span>
+  <span class="credit" lang="tr">Kulaklık düzeltme eğrileri <a href="https://github.com/jaakkopasanen/AutoEq">AutoEq</a> projesinden (MIT lisansı, Jaakko Pasanen) alınan oratory1990, Rtings ve Kuulokenurkka ölçümlerine dayanır.</span>
+</footer>
+
+<script>
+function setLang(){var h=document.documentElement,l=h.dataset.lang==='tr'?'en':'tr';h.dataset.lang=l;h.lang=l;try{localStorage.setItem('lang',l)}catch(e){}}
+</script>
+</body>
+</html>
