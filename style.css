@@ -3,7 +3,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 
 /* dil: html[data-lang] değerine göre tr/en metinleri */
 html[data-lang="tr"] [lang="en"],html[data-lang="en"] [lang="tr"]{display:none!important}
